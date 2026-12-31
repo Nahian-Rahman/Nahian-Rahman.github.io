@@ -5,7 +5,7 @@ author_profile: true
 ---
 
 
-I am Dr Nahian Rahman, a researcher in robotics and rehabilitation technology at the University of Bristol.
+I am Nahian Rahman, a researcher in robotics and rehabilitation technology at the University of Bristol.
 
 ## Research interests
 
