@@ -40,4 +40,3 @@ My emerging research direction, **FRAME — Functionally Reconfigurable Artifici
 - **PhD, Advanced Robotics** — Italian Institute of Technology, Italy, 2018.
 - **MSc, Mechanical Engineering** — Pusan National University, South Korea, 2014.
 - **BSc, Mechanical Engineering** — Bangladesh University of Engineering and Technology (BUET), Bangladesh, 2009.
-
